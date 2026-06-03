@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Bryan
 
-<!--
-**BryanCode-Labs/BryanCode-Labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Ingeniería de Sistemas en formación, enfocado en desarrollar habilidades prácticas en análisis de datos, SQL, Python, Power BI, Git y documentación técnica.
 
-Here are some ideas to get you started:
+Actualmente estoy construyendo proyectos pequeños pero completos para fortalecer mi portafolio y prepararme para roles junior en tecnología, análisis de datos, BI, QA, soporte tecnológico y sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías que estoy practicando
+
+- SQL básico aplicado a consultas y análisis de datos
+- Python para automatización y análisis
+- Power BI para visualización de información
+- Git y GitHub para control de versiones
+- Fundamentos de documentación técnica
+
+## En qué estoy trabajando ahora
+
+Estoy construyendo mi primer proyecto de portafolio: un análisis de ventas con SQL, Python y Power BI.
+
+## Objetivo profesional
+
+Convertirme en un perfil junior sólido, capaz de analizar problemas, documentar soluciones y construir proyectos técnicos bien organizados.
